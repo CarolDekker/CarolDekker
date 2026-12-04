@@ -18,14 +18,13 @@
 | Repository | Problem solved |
 |---|---|
 | [**salesforce-messaging-agent-agentforce-and-einstein-bot**](https://github.com/CarolDekker/salesforce-messaging-agent-agentforce-and-einstein-bot) | The same WhatsApp service flow built twice, as an Agentforce Agent Script agent and as a classic Einstein Bot: customer identification with retry limits, flows called by the bot, Case plus approval, Omni-Channel routing and session metrics |
-| [**salesforce-partner-portal-onboarding-flows**](https://github.com/CarolDekker/salesforce-partner-portal-onboarding-flows) | Experience Cloud partner onboarding without `MIXED_DML_OPERATION`: a status-driven chain of record-triggered flows on scheduled paths, permission sets and role level by partner type, and an invocable batch that re-shares records when a user changes company |
+| [**salesforce-erp-integration-patterns**](https://github.com/CarolDekker/salesforce-erp-integration-patterns) | Salesforce to ERP integration in Apex and LWC: per-tenant Named Credentials with OAuth, callout before DML, a self-re-enqueuing paged Queueable, Platform Event live updates and a structured integration log |
+| [**salesforce-partner-portal-onboarding-flows**](https://github.com/CarolDekker/salesforce-partner-portal-onboarding-flows) | Experience Cloud partner onboarding with a status-driven chain of record-triggered flows that avoids MIXED_DML_OPERATION, plus an invocable batch that re-shares records on company transfer |
+| [**salesforce-flow-admin-toolkit**](https://github.com/CarolDekker/salesforce-flow-admin-toolkit) | Automation an admin can maintain: Flow approval orchestration with tiers in Custom Metadata, a stage guardrail, CPF/CNPJ formula validation and CNPJ/CEP lookup over public APIs |
 | [**ufsc-thesis-idea-mining-sbert**](https://github.com/CarolDekker/ufsc-thesis-idea-mining-sbert) | Undergraduate thesis (top grade): selecting innovation ideas with SBERT embeddings, clustering and a Qdrant vector database, plus LLM Q&A for market SWOT analysis |
 | [**salesforce-reports-dashboards-sample**](https://github.com/CarolDekker/salesforce-reports-dashboards-sample) | Sales and finance visibility: 21 reports and 2 dashboards generated in bulk as SFDX metadata from PowerShell scripts |
 | [**salesforce-learning-lab**](https://github.com/CarolDekker/salesforce-learning-lab) | My study log: Trailhead LWC exercises, Apex practice and my development plan |
 | [**python-studies**](https://github.com/CarolDekker/python-studies) | Python exercises and a data visualization project on tourism data |
-
-> **Coming soon:** ERP integration patterns in Apex and LWC · a Flow admin toolkit.
-
 ## Tools
 
 <p align="center">
@@ -70,6 +69,6 @@
 
 Transformo regras de negócio complexas em soluções Salesforce limpas, do desenho ao deploy: Flow, Approval Process, Apex e LWC em Sales, Service, Experience e Commerce Cloud, além de agentes conversacionais em Agentforce e Einstein Bot. Uso SQL e Excel no dia a dia para migração de dados.
 
-Cada repositório Salesforce aqui é uma reescrita original e genérica em um domínio fictício, sem código nem dados de cliente. Destaques: um agente de atendimento por WhatsApp construído duas vezes, em Agentforce e em Einstein Bot clássico; o onboarding de usuários parceiros no Experience Cloud com uma cadeia de fluxos que evita Mixed DML; meu TCC (nota máxima) sobre seleção de ideias com SBERT, clusterização e Qdrant; uma amostra de relatórios e dashboards gerados por script; meu laboratório de estudos com Trailhead e PDI; e estudos de Python.
+Cada repositório Salesforce aqui é uma reescrita original e genérica em um domínio fictício, sem código nem dados de cliente. Destaques: um agente de atendimento por WhatsApp construído duas vezes, em Agentforce e em Einstein Bot clássico; padrões de integração com ERP em Apex e LWC; o onboarding de parceiros em Experience Cloud com flows que evitam o erro de Mixed DML; um kit de automações em Flow para administradores; meu TCC (nota máxima) sobre seleção de ideias com SBERT, clusterização e Qdrant; uma amostra de relatórios e dashboards gerados por script; meu laboratório de estudos com Trailhead e PDI; e estudos de Python.
 
 </details>
